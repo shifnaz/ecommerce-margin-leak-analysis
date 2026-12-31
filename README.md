@@ -3,7 +3,7 @@
 
 An executive Power BI investigation into a 150,000-row, 5-table e-commerce dataset structured in a **Star Schema**. This case study pinpoints *where* profit leaks between Gross Sales and Gross Profit—and isolates the exact promotional and category levers driving margin compression.
 
-![Dashboard Preview](./dashboard_screenshot.png)
+![Dashboard Preview](./dashboard-screenshot.png)
 
 ---
 
